@@ -41,6 +41,7 @@ text-align:center;
 }
 body{
 font-family: 'Roboto', sans-serif; 
+zoom: 0.8;
 }
 .last {
     display: flex;
